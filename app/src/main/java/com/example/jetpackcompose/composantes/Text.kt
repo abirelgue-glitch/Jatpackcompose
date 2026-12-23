@@ -13,7 +13,7 @@ import androidx.compose.ui.unit.sp
 
 @Composable
 fun Text (txt : String = "", padding : Int = 20 , size : Int = 16 ) {
-    Text(txt , Modifier.padding(padding.dp) , frontSize = size.sp , color = Color.Blue
+    Text(txt , Modifier.padding(padding.dp) , fontSize = size.sp , color = Color.Blue
     )
 
 }
